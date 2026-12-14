@@ -1,0 +1,11 @@
+customer_id,name,tenure_months,contract_type,monthly_charge,support_tickets,payment_method,churn
+CUST01,Aditi Rao,2,Month-To-Month,85.5,4,Electronic Check,1
+CUST02,Bikram Roy,24,Two-Year,45.0,0,Bank Transfer,0
+CUST03,Chitra Sen,6,Month-To-Month,70.2,3,Credit Card,1
+CUST04,Devendra P,36,Two-Year,65.0,1,Credit Card,0
+CUST05,Esha Deol,3,Month-To-Month,90.0,5,Electronic Check,1
+CUST06,Farhan Ali,12,One-Year,55.5,1,Bank Transfer,0
+CUST07,Gauri Khan,1,Month-To-Month,80.0,4,Electronic Check,1
+CUST08,Harish B,48,Two-Year,35.0,0,Bank Transfer,0
+CUST09,Indira V,9,Month-To-Month,75.0,2,Credit Card,0
+CUST10,Jatin Saraf,18,One-Year,60.0,2,Credit Card,0
